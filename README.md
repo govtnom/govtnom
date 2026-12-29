@@ -1,69 +1,29 @@
-## Hey 👋, I'm Raymond Eboesomi  
-  
+# Hi, I'm Raymond Eboesomi
 
-<a href="https://github.com/govtnom" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/govtnom" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.linkedin.com/in/rayeboesomi" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://medium.com/weyray" target="_blank">
-<img src=https://img.shields.io/badge/medium-%23292929.svg?&style=for-the-badge&logo=medium&logoColor=white alt=medium style="margin-bottom: 5px;" />
-</a>  
-  
+I'm a product manager working towards technical product management. I turn messy business problems into clear requirements, then work with engineers to ship them.
 
+My background covers electricity, digital identity, fintech and enterprise software.
 
+## Work I've done
 
-### Glad to see you here!  
-Product, Strategy & Operations. 
+- **Enterprise systems, Infogate Digital Systems:** requirements, user stories and testing for public sector digital projects.
+- **Rural fintech, Cam Dairies:** product strategy and roadmap for a platform serving pastoralists, shaped by feedback from about 500 of them.
+- **ERP, Vantage Management Consultancy:** owned the roadmap from discovery to deployment.
+- **Digital identity, Vantage Management Consultancy:** helped run national ID enrolment across more than 23 sites.
+- **Electricity distribution:** used SQL and dashboards to spot fraud and improve customer payments.
 
-<br/>  
+## What I'm doing here
 
+I'm learning to build by shipping small products in public. Projects will appear here as they are ready to try.
 
+## Tools I use
 
+SQL, Tableau, Power BI, Jira, Notion, Claude, ChatGPT
 
-</td><td valign="top" width="50%">
+## Writing
 
+I write on [Medium](https://medium.com/@Weyray) about product management, including why the power sector needs product managers.
 
+## Say hello
 
-</td></tr></table>  
-
-<br/>  
-
-
-## Languages and Tools  
-<div align="center">  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="25" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="25" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powerbi.png" alt="Power Bi" height="25" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/r.svg" alt="R" height="25" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="25" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tableau.svg" alt="Tableau" height="25" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/salesforce.png" alt="Salesforce" height="25" />  
-</div>  
-
-<br/>  
-
-
-## Github Stats  
-<table><tr><td valign="top" width="50%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=govtnom&show_icons=true&count_private=true&hide_border=true" align="left" style="width: 100%" />
-
-
-
-<br/>  
-
-![Profile views counter](https://komarev.com/ghpvc/?username=govtnom&&style=flat-square)  
-  
-
-<br/>  
-
-
-<br />
-
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
+[LinkedIn](https://www.linkedin.com/in/rayeboesomi) | [Twitter](https://twitter.com/govtnom)
